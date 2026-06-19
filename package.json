@@ -1,0 +1,18 @@
+{
+  "name": "itrade-kommo-backend",
+  "version": "1.0.0",
+  "description": "Backend proxy para integração Kommo CRM com iTrade",
+  "main": "backend.js",
+  "scripts": {
+    "start": "node backend.js",
+    "dev": "nodemon backend.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "node-fetch": "^3.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

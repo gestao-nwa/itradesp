@@ -1,0 +1,55 @@
+﻿
+🔗 SETUP - BACKEND PHP NA HOSPEDAGEM
+=====================================
+
+📁 ESTRUTURA DE ARQUIVOS (fazer upload)
+- /public_html/index.html
+- /public_html/main.js
+- /public_html/style.css
+- /public_html/ab-test.js
+- /public_html/kommo-integration.js
+- /public_html/dashboard.html
+- /public_html/api/kommo/backend.php  ← ARQUIVO PHP NOVO
+
+📋 PASSO A PASSO:
+
+1. Acesse seu painel de controle (cPanel) da hospedagem
+
+2. Abra File Manager ou FTP (FileZilla)
+
+3. Na pasta /public_html, crie uma nova pasta chamada 'api'
+   → Dentro de 'api', crie outra pasta chamada 'kommo'
+   
+4. Na pasta /public_html/api/kommo, faça upload do arquivo:
+   → backend.php
+
+5. Certifique-se de que backend.php tem permissão 644
+
+6. Teste no navegador:
+   https://www.itradesp.com.br/api/kommo/backend.php?action=health
+   
+   Você deve ver resposta JSON avec status ok
+
+7. Se tudo certo, teste enviando um formulário na sua página!
+
+🟢 PRONTO! Backend PHP está funcionando na hospedagem!
+
+❌ ERROS COMUNS:
+
+Erro: 404 Not Found
+→ Confirme que backend.php está em /api/kommo/backend.php
+
+Erro: 500 Internal Server Error  
+→ cURL talvez não esteja habilitado
+→ Contate seu provedor
+
+Erro: Contato não é criado no Kommo
+→ Verifique token e pipeline ID em backend.php
+→ Confira se página está em HTTPS
+
+✅ FUNCIONANDO AGORA:
+- Formulários enviados direto para Kommo ✓
+- Cliques em WhatsApp rastreados ✓
+- A/B test funcionando ✓
+- Dashboard mostrando estatísticas ✓
+
